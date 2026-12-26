@@ -1,0 +1,17 @@
+pendulum: 100 random starts (seed 123), 15 s, no pushes. success = |θ|<10° for the last 2 s
+                            success   t upright (s)  effort Σa²/s   mean return
+SB3 PPO                        100%            1.86         0.086        -424.9
+RSL-RL PPO                     100%            2.39         0.211        -638.3
+LQR + energy swing-up          100%            1.28         0.052        -443.8
+
+cartpole: 100 random starts (seed 123), 15 s, no pushes. success = |θ|<10° for the last 2 s
+                            success   t upright (s)  effort Σa²/s   mean return
+SB3 PPO                        100%            1.86         0.042         691.5
+RSL-RL PPO                     100%            1.54         0.058         688.3
+LQR + energy swing-up          100%            1.81         0.028         695.7
+
+wheel: 100 random starts (seed 123), 15 s, no pushes. success = |θ|<10° for the last 2 s
+                            success   t upright (s)  effort Σa²/s   mean return
+SB3 PPO                        100%            1.15         0.050         715.4
+RSL-RL PPO                      99%            1.52         0.075         690.8
+LQR + energy swing-up          100%            1.78         0.036         698.1

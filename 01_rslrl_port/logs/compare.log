@@ -1,0 +1,98 @@
+saved /mnt/attach/project-files/robotics_winter_sims/01_rslrl_port/plots/learning_curves_sb3_vs_rsl.png
+--------------------------------------------------------------------------------
+Resolved observation sets: 
+	 actor :  ['policy']
+	 critic :  ['policy']
+--------------------------------------------------------------------------------
+Actor Model: MLPModel(
+  (obs_normalizer): EmpiricalNormalization()
+  (distribution): GaussianDistribution()
+  (mlp): MLP(
+    (0): Linear(in_features=3, out_features=128, bias=True)
+    (1): ELU(alpha=1.0)
+    (2): Linear(in_features=128, out_features=128, bias=True)
+    (3): ELU(alpha=1.0)
+    (4): Linear(in_features=128, out_features=1, bias=True)
+  )
+)
+Critic Model: MLPModel(
+  (obs_normalizer): EmpiricalNormalization()
+  (mlp): MLP(
+    (0): Linear(in_features=3, out_features=128, bias=True)
+    (1): ELU(alpha=1.0)
+    (2): Linear(in_features=128, out_features=128, bias=True)
+    (3): ELU(alpha=1.0)
+    (4): Linear(in_features=128, out_features=1, bias=True)
+  )
+)
+saved /mnt/attach/project-files/robotics_winter_sims/01_rslrl_port/plots/rollouts_sb3_vs_rsl_pendulum.png
+pendulum: 100 random starts (seed 123), 15 s, no pushes. success = |θ|<10° for the last 2 s
+                            success   t upright (s)  effort Σa²/s   mean return
+SB3 PPO                        100%            1.86         0.086        -424.9
+RSL-RL PPO                     100%            2.39         0.211        -638.3
+LQR + energy swing-up          100%            1.28         0.052        -443.8
+--------------------------------------------------------------------------------
+Resolved observation sets: 
+	 actor :  ['policy']
+	 critic :  ['policy']
+--------------------------------------------------------------------------------
+Actor Model: MLPModel(
+  (obs_normalizer): EmpiricalNormalization()
+  (distribution): GaussianDistribution()
+  (mlp): MLP(
+    (0): Linear(in_features=5, out_features=128, bias=True)
+    (1): ELU(alpha=1.0)
+    (2): Linear(in_features=128, out_features=128, bias=True)
+    (3): ELU(alpha=1.0)
+    (4): Linear(in_features=128, out_features=1, bias=True)
+  )
+)
+Critic Model: MLPModel(
+  (obs_normalizer): EmpiricalNormalization()
+  (mlp): MLP(
+    (0): Linear(in_features=5, out_features=128, bias=True)
+    (1): ELU(alpha=1.0)
+    (2): Linear(in_features=128, out_features=128, bias=True)
+    (3): ELU(alpha=1.0)
+    (4): Linear(in_features=128, out_features=1, bias=True)
+  )
+)
+saved /mnt/attach/project-files/robotics_winter_sims/01_rslrl_port/plots/rollouts_sb3_vs_rsl_cartpole.png
+cartpole: 100 random starts (seed 123), 15 s, no pushes. success = |θ|<10° for the last 2 s
+                            success   t upright (s)  effort Σa²/s   mean return
+SB3 PPO                        100%            1.86         0.042         691.5
+RSL-RL PPO                     100%            1.54         0.058         688.3
+LQR + energy swing-up          100%            1.81         0.028         695.7
+--------------------------------------------------------------------------------
+Resolved observation sets: 
+	 actor :  ['policy']
+	 critic :  ['policy']
+--------------------------------------------------------------------------------
+Actor Model: MLPModel(
+  (obs_normalizer): EmpiricalNormalization()
+  (distribution): GaussianDistribution()
+  (mlp): MLP(
+    (0): Linear(in_features=4, out_features=128, bias=True)
+    (1): ELU(alpha=1.0)
+    (2): Linear(in_features=128, out_features=128, bias=True)
+    (3): ELU(alpha=1.0)
+    (4): Linear(in_features=128, out_features=1, bias=True)
+  )
+)
+Critic Model: MLPModel(
+  (obs_normalizer): EmpiricalNormalization()
+  (mlp): MLP(
+    (0): Linear(in_features=4, out_features=128, bias=True)
+    (1): ELU(alpha=1.0)
+    (2): Linear(in_features=128, out_features=128, bias=True)
+    (3): ELU(alpha=1.0)
+    (4): Linear(in_features=128, out_features=1, bias=True)
+  )
+)
+saved /mnt/attach/project-files/robotics_winter_sims/01_rslrl_port/plots/rollouts_sb3_vs_rsl_wheel.png
+wheel: 100 random starts (seed 123), 15 s, no pushes. success = |θ|<10° for the last 2 s
+                            success   t upright (s)  effort Σa²/s   mean return
+SB3 PPO                        100%            1.15         0.050         715.4
+RSL-RL PPO                      99%            1.52         0.075         690.8
+LQR + energy swing-up          100%            1.78         0.036         698.1
+saved /mnt/attach/project-files/robotics_winter_sims/01_rslrl_port/plots/benchmark_sb3_vs_rsl.txt
